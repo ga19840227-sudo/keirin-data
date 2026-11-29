@@ -1,15 +1,15 @@
 {
-  "generated_jst": "2026-11-29T09:15:56.129476+09:00",
+  "generated_jst": "2026-11-29T10:31:18.024775+09:00",
   "last_7_days": {
     "20261129": {
-      "races": 1,
-      "old_top1": 0,
-      "old_top5": 0,
-      "old_top10": 0,
-      "experimental_top1": 0,
-      "experimental_top5": 0,
-      "experimental_top10": 0,
-      "pair_top1": 0,
+      "races": 4,
+      "old_top1": 1,
+      "old_top5": 1,
+      "old_top10": 1,
+      "experimental_top1": 1,
+      "experimental_top5": 1,
+      "experimental_top10": 1,
+      "pair_top1": 1,
       "errors": [],
       "miss_examples": [
         {
@@ -68,15 +68,129 @@
               3
             ]
           ]
+        },
+        {
+          "race_id": "028520261129",
+          "actual": [
+            5,
+            3,
+            7
+          ],
+          "old_top3": [
+            [
+              7,
+              1,
+              4
+            ],
+            [
+              7,
+              1,
+              5
+            ],
+            [
+              1,
+              7,
+              4
+            ]
+          ],
+          "experimental_top3": [
+            [
+              1,
+              7,
+              4
+            ],
+            [
+              1,
+              7,
+              5
+            ],
+            [
+              7,
+              1,
+              4
+            ]
+          ],
+          "lines": [
+            [
+              5,
+              3,
+              2
+            ],
+            [
+              6
+            ],
+            [
+              7,
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "race_id": "038520261129",
+          "actual": [
+            5,
+            2,
+            7
+          ],
+          "old_top3": [
+            [
+              3,
+              7,
+              5
+            ],
+            [
+              7,
+              3,
+              5
+            ],
+            [
+              3,
+              7,
+              4
+            ]
+          ],
+          "experimental_top3": [
+            [
+              7,
+              3,
+              5
+            ],
+            [
+              3,
+              7,
+              5
+            ],
+            [
+              7,
+              3,
+              4
+            ]
+          ],
+          "lines": [
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2,
+              6
+            ]
+          ]
         }
       ],
-      "old_top1_rate": 0.0,
-      "old_top5_rate": 0.0,
-      "old_top10_rate": 0.0,
-      "experimental_top1_rate": 0.0,
-      "experimental_top5_rate": 0.0,
-      "experimental_top10_rate": 0.0,
-      "pair_top1_rate": 0.0
+      "old_top1_rate": 0.25,
+      "old_top5_rate": 0.25,
+      "old_top10_rate": 0.25,
+      "experimental_top1_rate": 0.25,
+      "experimental_top5_rate": 0.25,
+      "experimental_top10_rate": 0.25,
+      "pair_top1_rate": 0.25
     },
     "20261128": {
       "races": 49,
