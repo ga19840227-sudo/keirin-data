@@ -1,14 +1,14 @@
 {
-  "generated_jst": "2026-11-30T13:45:34.337800+09:00",
+  "generated_jst": "2026-11-30T14:55:21.813769+09:00",
   "last_7_days": {
     "20261130": {
-      "races": 12,
+      "races": 14,
       "old_top1": 3,
-      "old_top5": 7,
-      "old_top10": 9,
+      "old_top5": 8,
+      "old_top10": 10,
       "experimental_top1": 3,
-      "experimental_top5": 6,
-      "experimental_top10": 9,
+      "experimental_top5": 7,
+      "experimental_top10": 10,
       "pair_top1": 5,
       "errors": [],
       "miss_examples": [
@@ -296,15 +296,72 @@
               4
             ]
           ]
+        },
+        {
+          "race_id": "086120261130",
+          "actual": [
+            2,
+            5,
+            4
+          ],
+          "old_top3": [
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              5
+            ]
+          ],
+          "experimental_top3": [
+            [
+              4,
+              2,
+              1
+            ],
+            [
+              4,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              1
+            ]
+          ],
+          "lines": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              3,
+              5
+            ]
+          ]
         }
       ],
-      "old_top1_rate": 0.25,
-      "old_top5_rate": 0.5833,
-      "old_top10_rate": 0.75,
-      "experimental_top1_rate": 0.25,
+      "old_top1_rate": 0.2143,
+      "old_top5_rate": 0.5714,
+      "old_top10_rate": 0.7143,
+      "experimental_top1_rate": 0.2143,
       "experimental_top5_rate": 0.5,
-      "experimental_top10_rate": 0.75,
-      "pair_top1_rate": 0.4167
+      "experimental_top10_rate": 0.7143,
+      "pair_top1_rate": 0.3571
     },
     "20261129": {
       "races": 53,
