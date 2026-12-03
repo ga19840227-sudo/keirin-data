@@ -1,6 +1,6 @@
 {
   "scope": "Frozen pre-start predictions with verified pre-start rider inputs and confirmed finish only",
-  "n": 1543,
+  "n": 1557,
   "by_day": {
     "20261110": {
       "races": 76,
@@ -53,6 +53,19 @@
       "top5_trifecta_rate": 0.1935,
       "top10_trifecta_rate": 0.3226,
       "top20_trifecta_rate": 0.3871
+    },
+    "20261203": {
+      "races": 61,
+      "top1_pair_hits": 19,
+      "top3_pair_hits": 34,
+      "top5_trifecta_hits": 24,
+      "top10_trifecta_hits": 30,
+      "top20_trifecta_hits": 34,
+      "top1_pair_rate": 0.3115,
+      "top3_pair_rate": 0.5574,
+      "top5_trifecta_rate": 0.3934,
+      "top10_trifecta_rate": 0.4918,
+      "top20_trifecta_rate": 0.5574
     },
     "20261117": {
       "races": 67,
@@ -210,19 +223,6 @@
       "top10_trifecta_rate": 0.3235,
       "top20_trifecta_rate": 0.4853
     },
-    "20261203": {
-      "races": 47,
-      "top1_pair_hits": 12,
-      "top3_pair_hits": 24,
-      "top5_trifecta_hits": 15,
-      "top10_trifecta_hits": 21,
-      "top20_trifecta_hits": 24,
-      "top1_pair_rate": 0.2553,
-      "top3_pair_rate": 0.5106,
-      "top5_trifecta_rate": 0.3191,
-      "top10_trifecta_rate": 0.4468,
-      "top20_trifecta_rate": 0.5106
-    },
     "20261126": {
       "races": 78,
       "top1_pair_hits": 17,
@@ -330,30 +330,30 @@
   },
   "by_actual_finish": {
     "cross_line": {
-      "races": 741,
-      "top1_pair_hits": 66,
-      "top3_pair_hits": 197,
-      "top5_trifecta_hits": 101,
-      "top10_trifecta_hits": 166,
-      "top20_trifecta_hits": 268,
-      "top1_pair_rate": 0.0891,
-      "top3_pair_rate": 0.2659,
-      "top5_trifecta_rate": 0.1363,
-      "top10_trifecta_rate": 0.224,
-      "top20_trifecta_rate": 0.3617
+      "races": 750,
+      "top1_pair_hits": 70,
+      "top3_pair_hits": 203,
+      "top5_trifecta_hits": 107,
+      "top10_trifecta_hits": 172,
+      "top20_trifecta_hits": 274,
+      "top1_pair_rate": 0.0933,
+      "top3_pair_rate": 0.2707,
+      "top5_trifecta_rate": 0.1427,
+      "top10_trifecta_rate": 0.2293,
+      "top20_trifecta_rate": 0.3653
     },
     "leader_then_second": {
-      "races": 398,
-      "top1_pair_hits": 199,
-      "top3_pair_hits": 273,
-      "top5_trifecta_hits": 175,
-      "top10_trifecta_hits": 234,
-      "top20_trifecta_hits": 280,
-      "top1_pair_rate": 0.5,
-      "top3_pair_rate": 0.6859,
-      "top5_trifecta_rate": 0.4397,
-      "top10_trifecta_rate": 0.5879,
-      "top20_trifecta_rate": 0.7035
+      "races": 402,
+      "top1_pair_hits": 202,
+      "top3_pair_hits": 276,
+      "top5_trifecta_hits": 178,
+      "top10_trifecta_hits": 237,
+      "top20_trifecta_hits": 283,
+      "top1_pair_rate": 0.5025,
+      "top3_pair_rate": 0.6866,
+      "top5_trifecta_rate": 0.4428,
+      "top10_trifecta_rate": 0.5896,
+      "top20_trifecta_rate": 0.704
     },
     "same_line_other": {
       "races": 130,
@@ -369,168 +369,168 @@
       "top20_trifecta_rate": 0.1615
     },
     "second_then_leader": {
-      "races": 274,
+      "races": 275,
       "top1_pair_hits": 53,
-      "top3_pair_hits": 173,
+      "top3_pair_hits": 174,
       "top5_trifecta_hits": 97,
       "top10_trifecta_hits": 144,
-      "top20_trifecta_hits": 175,
-      "top1_pair_rate": 0.1934,
-      "top3_pair_rate": 0.6314,
-      "top5_trifecta_rate": 0.354,
-      "top10_trifecta_rate": 0.5255,
-      "top20_trifecta_rate": 0.6387
+      "top20_trifecta_hits": 176,
+      "top1_pair_rate": 0.1927,
+      "top3_pair_rate": 0.6327,
+      "top5_trifecta_rate": 0.3527,
+      "top10_trifecta_rate": 0.5236,
+      "top20_trifecta_rate": 0.64
     }
   },
   "by_predicted_pair": {
     "cross_line_pair": {
-      "races": 537,
-      "top1_pair_hits": 66,
-      "top3_pair_hits": 201,
-      "top5_trifecta_hits": 115,
-      "top10_trifecta_hits": 171,
-      "top20_trifecta_hits": 254,
-      "top1_pair_rate": 0.1229,
-      "top3_pair_rate": 0.3743,
-      "top5_trifecta_rate": 0.2142,
-      "top10_trifecta_rate": 0.3184,
-      "top20_trifecta_rate": 0.473
+      "races": 545,
+      "top1_pair_hits": 70,
+      "top3_pair_hits": 207,
+      "top5_trifecta_hits": 121,
+      "top10_trifecta_hits": 177,
+      "top20_trifecta_hits": 260,
+      "top1_pair_rate": 0.1284,
+      "top3_pair_rate": 0.3798,
+      "top5_trifecta_rate": 0.222,
+      "top10_trifecta_rate": 0.3248,
+      "top20_trifecta_rate": 0.4771
     },
     "same_line_pair": {
-      "races": 1006,
-      "top1_pair_hits": 252,
-      "top3_pair_hits": 446,
-      "top5_trifecta_hits": 258,
-      "top10_trifecta_hits": 377,
-      "top20_trifecta_hits": 490,
-      "top1_pair_rate": 0.2505,
-      "top3_pair_rate": 0.4433,
-      "top5_trifecta_rate": 0.2565,
-      "top10_trifecta_rate": 0.3748,
-      "top20_trifecta_rate": 0.4871
+      "races": 1012,
+      "top1_pair_hits": 255,
+      "top3_pair_hits": 450,
+      "top5_trifecta_hits": 261,
+      "top10_trifecta_hits": 380,
+      "top20_trifecta_hits": 494,
+      "top1_pair_rate": 0.252,
+      "top3_pair_rate": 0.4447,
+      "top5_trifecta_rate": 0.2579,
+      "top10_trifecta_rate": 0.3755,
+      "top20_trifecta_rate": 0.4881
     }
   },
   "by_predicted_first_b_count": {
     "mid_3_7": {
-      "races": 334,
-      "top1_pair_hits": 63,
-      "top3_pair_hits": 142,
-      "top5_trifecta_hits": 79,
-      "top10_trifecta_hits": 114,
-      "top20_trifecta_hits": 159,
-      "top1_pair_rate": 0.1886,
-      "top3_pair_rate": 0.4251,
-      "top5_trifecta_rate": 0.2365,
-      "top10_trifecta_rate": 0.3413,
-      "top20_trifecta_rate": 0.476
+      "races": 338,
+      "top1_pair_hits": 65,
+      "top3_pair_hits": 146,
+      "top5_trifecta_hits": 83,
+      "top10_trifecta_hits": 118,
+      "top20_trifecta_hits": 163,
+      "top1_pair_rate": 0.1923,
+      "top3_pair_rate": 0.432,
+      "top5_trifecta_rate": 0.2456,
+      "top10_trifecta_rate": 0.3491,
+      "top20_trifecta_rate": 0.4822
     },
     "high_8_plus": {
-      "races": 872,
-      "top1_pair_hits": 195,
-      "top3_pair_hits": 392,
-      "top5_trifecta_hits": 224,
-      "top10_trifecta_hits": 335,
-      "top20_trifecta_hits": 443,
-      "top1_pair_rate": 0.2236,
-      "top3_pair_rate": 0.4495,
-      "top5_trifecta_rate": 0.2569,
-      "top10_trifecta_rate": 0.3842,
-      "top20_trifecta_rate": 0.508
+      "races": 879,
+      "top1_pair_hits": 199,
+      "top3_pair_hits": 397,
+      "top5_trifecta_hits": 228,
+      "top10_trifecta_hits": 339,
+      "top20_trifecta_hits": 448,
+      "top1_pair_rate": 0.2264,
+      "top3_pair_rate": 0.4516,
+      "top5_trifecta_rate": 0.2594,
+      "top10_trifecta_rate": 0.3857,
+      "top20_trifecta_rate": 0.5097
     },
     "low_0_2": {
-      "races": 337,
-      "top1_pair_hits": 60,
-      "top3_pair_hits": 113,
-      "top5_trifecta_hits": 70,
-      "top10_trifecta_hits": 99,
-      "top20_trifecta_hits": 142,
-      "top1_pair_rate": 0.178,
+      "races": 340,
+      "top1_pair_hits": 61,
+      "top3_pair_hits": 114,
+      "top5_trifecta_hits": 71,
+      "top10_trifecta_hits": 100,
+      "top20_trifecta_hits": 143,
+      "top1_pair_rate": 0.1794,
       "top3_pair_rate": 0.3353,
-      "top5_trifecta_rate": 0.2077,
-      "top10_trifecta_rate": 0.2938,
-      "top20_trifecta_rate": 0.4214
+      "top5_trifecta_rate": 0.2088,
+      "top10_trifecta_rate": 0.2941,
+      "top20_trifecta_rate": 0.4206
     }
   },
   "by_predicted_first_maku": {
     "low_0_2": {
-      "races": 614,
-      "top1_pair_hits": 116,
-      "top3_pair_hits": 235,
-      "top5_trifecta_hits": 128,
-      "top10_trifecta_hits": 191,
-      "top20_trifecta_hits": 266,
-      "top1_pair_rate": 0.1889,
-      "top3_pair_rate": 0.3827,
-      "top5_trifecta_rate": 0.2085,
-      "top10_trifecta_rate": 0.3111,
-      "top20_trifecta_rate": 0.4332
+      "races": 618,
+      "top1_pair_hits": 117,
+      "top3_pair_hits": 237,
+      "top5_trifecta_hits": 130,
+      "top10_trifecta_hits": 193,
+      "top20_trifecta_hits": 268,
+      "top1_pair_rate": 0.1893,
+      "top3_pair_rate": 0.3835,
+      "top5_trifecta_rate": 0.2104,
+      "top10_trifecta_rate": 0.3123,
+      "top20_trifecta_rate": 0.4337
     },
     "mid_3_7": {
-      "races": 714,
-      "top1_pair_hits": 158,
-      "top3_pair_hits": 316,
-      "top5_trifecta_hits": 191,
-      "top10_trifecta_hits": 280,
-      "top20_trifecta_hits": 368,
-      "top1_pair_rate": 0.2213,
-      "top3_pair_rate": 0.4426,
-      "top5_trifecta_rate": 0.2675,
-      "top10_trifecta_rate": 0.3922,
-      "top20_trifecta_rate": 0.5154
+      "races": 719,
+      "top1_pair_hits": 161,
+      "top3_pair_hits": 320,
+      "top5_trifecta_hits": 194,
+      "top10_trifecta_hits": 283,
+      "top20_trifecta_hits": 372,
+      "top1_pair_rate": 0.2239,
+      "top3_pair_rate": 0.4451,
+      "top5_trifecta_rate": 0.2698,
+      "top10_trifecta_rate": 0.3936,
+      "top20_trifecta_rate": 0.5174
     },
     "high_8_plus": {
-      "races": 215,
-      "top1_pair_hits": 44,
-      "top3_pair_hits": 96,
-      "top5_trifecta_hits": 54,
-      "top10_trifecta_hits": 77,
-      "top20_trifecta_hits": 110,
-      "top1_pair_rate": 0.2047,
-      "top3_pair_rate": 0.4465,
-      "top5_trifecta_rate": 0.2512,
-      "top10_trifecta_rate": 0.3581,
-      "top20_trifecta_rate": 0.5116
+      "races": 220,
+      "top1_pair_hits": 47,
+      "top3_pair_hits": 100,
+      "top5_trifecta_hits": 58,
+      "top10_trifecta_hits": 81,
+      "top20_trifecta_hits": 114,
+      "top1_pair_rate": 0.2136,
+      "top3_pair_rate": 0.4545,
+      "top5_trifecta_rate": 0.2636,
+      "top10_trifecta_rate": 0.3682,
+      "top20_trifecta_rate": 0.5182
     }
   },
   "by_predicted_first_sashi": {
     "low_0_2": {
-      "races": 1006,
-      "top1_pair_hits": 217,
-      "top3_pair_hits": 451,
-      "top5_trifecta_hits": 243,
-      "top10_trifecta_hits": 369,
-      "top20_trifecta_hits": 494,
-      "top1_pair_rate": 0.2157,
-      "top3_pair_rate": 0.4483,
-      "top5_trifecta_rate": 0.2416,
-      "top10_trifecta_rate": 0.3668,
-      "top20_trifecta_rate": 0.4911
+      "races": 1014,
+      "top1_pair_hits": 222,
+      "top3_pair_hits": 458,
+      "top5_trifecta_hits": 249,
+      "top10_trifecta_hits": 375,
+      "top20_trifecta_hits": 501,
+      "top1_pair_rate": 0.2189,
+      "top3_pair_rate": 0.4517,
+      "top5_trifecta_rate": 0.2456,
+      "top10_trifecta_rate": 0.3698,
+      "top20_trifecta_rate": 0.4941
     },
     "mid_3_7": {
-      "races": 413,
-      "top1_pair_hits": 80,
-      "top3_pair_hits": 151,
-      "top5_trifecta_hits": 106,
-      "top10_trifecta_hits": 140,
-      "top20_trifecta_hits": 196,
-      "top1_pair_rate": 0.1937,
-      "top3_pair_rate": 0.3656,
-      "top5_trifecta_rate": 0.2567,
-      "top10_trifecta_rate": 0.339,
-      "top20_trifecta_rate": 0.4746
+      "races": 417,
+      "top1_pair_hits": 81,
+      "top3_pair_hits": 153,
+      "top5_trifecta_hits": 108,
+      "top10_trifecta_hits": 142,
+      "top20_trifecta_hits": 198,
+      "top1_pair_rate": 0.1942,
+      "top3_pair_rate": 0.3669,
+      "top5_trifecta_rate": 0.259,
+      "top10_trifecta_rate": 0.3405,
+      "top20_trifecta_rate": 0.4748
     },
     "high_8_plus": {
-      "races": 124,
-      "top1_pair_hits": 21,
-      "top3_pair_hits": 45,
-      "top5_trifecta_hits": 24,
-      "top10_trifecta_hits": 39,
-      "top20_trifecta_hits": 54,
-      "top1_pair_rate": 0.1694,
-      "top3_pair_rate": 0.3629,
-      "top5_trifecta_rate": 0.1935,
-      "top10_trifecta_rate": 0.3145,
-      "top20_trifecta_rate": 0.4355
+      "races": 126,
+      "top1_pair_hits": 22,
+      "top3_pair_hits": 46,
+      "top5_trifecta_hits": 25,
+      "top10_trifecta_hits": 40,
+      "top20_trifecta_hits": 55,
+      "top1_pair_rate": 0.1746,
+      "top3_pair_rate": 0.3651,
+      "top5_trifecta_rate": 0.1984,
+      "top10_trifecta_rate": 0.3175,
+      "top20_trifecta_rate": 0.4365
     }
   },
   "by_line_count": {
@@ -561,43 +561,43 @@
       "top20_trifecta_rate": 0.6667
     },
     "3": {
-      "races": 882,
-      "top1_pair_hits": 186,
-      "top3_pair_hits": 365,
-      "top5_trifecta_hits": 218,
-      "top10_trifecta_hits": 312,
-      "top20_trifecta_hits": 414,
-      "top1_pair_rate": 0.2109,
-      "top3_pair_rate": 0.4138,
-      "top5_trifecta_rate": 0.2472,
-      "top10_trifecta_rate": 0.3537,
-      "top20_trifecta_rate": 0.4694
+      "races": 889,
+      "top1_pair_hits": 189,
+      "top3_pair_hits": 370,
+      "top5_trifecta_hits": 222,
+      "top10_trifecta_hits": 316,
+      "top20_trifecta_hits": 419,
+      "top1_pair_rate": 0.2126,
+      "top3_pair_rate": 0.4162,
+      "top5_trifecta_rate": 0.2497,
+      "top10_trifecta_rate": 0.3555,
+      "top20_trifecta_rate": 0.4713
     },
     "4": {
-      "races": 364,
-      "top1_pair_hits": 65,
-      "top3_pair_hits": 135,
-      "top5_trifecta_hits": 72,
-      "top10_trifecta_hits": 108,
-      "top20_trifecta_hits": 153,
-      "top1_pair_rate": 0.1786,
-      "top3_pair_rate": 0.3709,
-      "top5_trifecta_rate": 0.1978,
-      "top10_trifecta_rate": 0.2967,
-      "top20_trifecta_rate": 0.4203
+      "races": 367,
+      "top1_pair_hits": 66,
+      "top3_pair_hits": 136,
+      "top5_trifecta_hits": 73,
+      "top10_trifecta_hits": 109,
+      "top20_trifecta_hits": 154,
+      "top1_pair_rate": 0.1798,
+      "top3_pair_rate": 0.3706,
+      "top5_trifecta_rate": 0.1989,
+      "top10_trifecta_rate": 0.297,
+      "top20_trifecta_rate": 0.4196
     },
     "7": {
-      "races": 125,
-      "top1_pair_hits": 26,
-      "top3_pair_hits": 64,
-      "top5_trifecta_hits": 40,
-      "top10_trifecta_hits": 55,
-      "top20_trifecta_hits": 79,
-      "top1_pair_rate": 0.208,
-      "top3_pair_rate": 0.512,
-      "top5_trifecta_rate": 0.32,
-      "top10_trifecta_rate": 0.44,
-      "top20_trifecta_rate": 0.632
+      "races": 129,
+      "top1_pair_hits": 29,
+      "top3_pair_hits": 68,
+      "top5_trifecta_hits": 44,
+      "top10_trifecta_hits": 59,
+      "top20_trifecta_hits": 83,
+      "top1_pair_rate": 0.2248,
+      "top3_pair_rate": 0.5271,
+      "top5_trifecta_rate": 0.3411,
+      "top10_trifecta_rate": 0.4574,
+      "top20_trifecta_rate": 0.6434
     },
     "5": {
       "races": 44,
@@ -615,30 +615,30 @@
   },
   "by_first_place_correctness": {
     "first_correct": {
-      "races": 653,
-      "top1_pair_hits": 318,
-      "top3_pair_hits": 455,
-      "top5_trifecta_hits": 268,
-      "top10_trifecta_hits": 362,
-      "top20_trifecta_hits": 462,
-      "top1_pair_rate": 0.487,
-      "top3_pair_rate": 0.6968,
-      "top5_trifecta_rate": 0.4104,
-      "top10_trifecta_rate": 0.5544,
-      "top20_trifecta_rate": 0.7075
+      "races": 662,
+      "top1_pair_hits": 325,
+      "top3_pair_hits": 464,
+      "top5_trifecta_hits": 277,
+      "top10_trifecta_hits": 371,
+      "top20_trifecta_hits": 471,
+      "top1_pair_rate": 0.4909,
+      "top3_pair_rate": 0.7009,
+      "top5_trifecta_rate": 0.4184,
+      "top10_trifecta_rate": 0.5604,
+      "top20_trifecta_rate": 0.7115
     },
     "first_wrong": {
-      "races": 890,
+      "races": 895,
       "top1_pair_hits": 0,
-      "top3_pair_hits": 192,
+      "top3_pair_hits": 193,
       "top5_trifecta_hits": 105,
       "top10_trifecta_hits": 186,
-      "top20_trifecta_hits": 282,
+      "top20_trifecta_hits": 283,
       "top1_pair_rate": 0.0,
-      "top3_pair_rate": 0.2157,
-      "top5_trifecta_rate": 0.118,
-      "top10_trifecta_rate": 0.209,
-      "top20_trifecta_rate": 0.3169
+      "top3_pair_rate": 0.2156,
+      "top5_trifecta_rate": 0.1173,
+      "top10_trifecta_rate": 0.2078,
+      "top20_trifecta_rate": 0.3162
     }
   },
   "examples": {
@@ -682,6 +682,36 @@
           [
             5,
             6,
+            1
+          ]
+        ],
+        "top10_hit": false
+      },
+      {
+        "race_id": "012220261203",
+        "actual": [
+          2,
+          4,
+          3
+        ],
+        "top1": [
+          3,
+          1
+        ],
+        "top_trifecta": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            4,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
             1
           ]
         ],
@@ -836,36 +866,6 @@
           ]
         ],
         "top10_hit": false
-      },
-      {
-        "race_id": "012620261123",
-        "actual": [
-          2,
-          1,
-          7
-        ],
-        "top1": [
-          2,
-          1
-        ],
-        "top_trifecta": [
-          [
-            2,
-            5,
-            1
-          ],
-          [
-            5,
-            2,
-            1
-          ],
-          [
-            1,
-            7,
-            2
-          ]
-        ],
-        "top10_hit": true
       }
     ],
     "leader_then_second": [
@@ -1626,6 +1626,30 @@
         "leader_b": "high_8_plus",
         "leader_maku": "mid_3_7",
         "leader_sashi": "low_0_2",
+        "line_count": "3",
+        "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "012220261203",
+      "actual": [
+        2,
+        4,
+        3
+      ],
+      "top1_pair": [
+        3,
+        1
+      ],
+      "top10_trifecta_hit": false,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "low_0_2",
+        "leader_sashi": "mid_3_7",
         "line_count": "3",
         "top_pick": "first_wrong"
       }
@@ -2396,6 +2420,30 @@
         "leader_sashi": "mid_3_7",
         "line_count": "7",
         "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "013420261203",
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "top1_pair": [
+        1,
+        2
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "mid_3_7",
+        "leader_maku": "high_8_plus",
+        "leader_sashi": "low_0_2",
+        "line_count": "7",
+        "top_pick": "first_correct"
       }
     },
     {
@@ -4631,6 +4679,30 @@
       }
     },
     {
+      "race_id": "017520261203",
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "top1_pair": [
+        1,
+        2
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "low_0_2",
+        "leader_maku": "mid_3_7",
+        "leader_sashi": "high_8_plus",
+        "line_count": "7",
+        "top_pick": "first_correct"
+      }
+    },
+    {
       "race_id": "018120261118",
       "actual": [
         1,
@@ -5275,6 +5347,30 @@
         "leader_maku": "low_0_2",
         "leader_sashi": "mid_3_7",
         "line_count": "4",
+        "top_pick": "first_correct"
+      }
+    },
+    {
+      "race_id": "022220261203",
+      "actual": [
+        2,
+        1,
+        4
+      ],
+      "top1_pair": [
+        2,
+        4
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "mid_3_7",
+        "leader_maku": "low_0_2",
+        "leader_sashi": "low_0_2",
+        "line_count": "3",
         "top_pick": "first_correct"
       }
     },
@@ -5996,6 +6092,30 @@
         "leader_sashi": "mid_3_7",
         "line_count": "3",
         "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "023420261203",
+      "actual": [
+        1,
+        3,
+        2
+      ],
+      "top1_pair": [
+        1,
+        2
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "mid_3_7",
+        "leader_maku": "high_8_plus",
+        "leader_sashi": "mid_3_7",
+        "line_count": "7",
+        "top_pick": "first_correct"
       }
     },
     {
@@ -8351,6 +8471,30 @@
       }
     },
     {
+      "race_id": "027520261203",
+      "actual": [
+        1,
+        2,
+        4
+      ],
+      "top1_pair": [
+        1,
+        2
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "high_8_plus",
+        "leader_sashi": "low_0_2",
+        "line_count": "7",
+        "top_pick": "first_correct"
+      }
+    },
+    {
       "race_id": "028120261119",
       "actual": [
         7,
@@ -9047,6 +9191,30 @@
       }
     },
     {
+      "race_id": "032220261203",
+      "actual": [
+        4,
+        1,
+        3
+      ],
+      "top1_pair": [
+        4,
+        1
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "leader_then_second",
+      "features": {
+        "day": "20261203",
+        "finish": "leader_then_second",
+        "prediction": "same_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "low_0_2",
+        "leader_sashi": "low_0_2",
+        "line_count": "3",
+        "top_pick": "first_correct"
+      }
+    },
+    {
       "race_id": "032420261110",
       "actual": [
         6,
@@ -9692,6 +9860,30 @@
         "leader_sashi": "mid_3_7",
         "line_count": "3",
         "top_pick": "first_correct"
+      }
+    },
+    {
+      "race_id": "033420261203",
+      "actual": [
+        5,
+        3,
+        6
+      ],
+      "top1_pair": [
+        1,
+        2
+      ],
+      "top10_trifecta_hit": false,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "same_line_pair",
+        "leader_b": "low_0_2",
+        "leader_maku": "low_0_2",
+        "leader_sashi": "high_8_plus",
+        "line_count": "3",
+        "top_pick": "first_wrong"
       }
     },
     {
@@ -12020,6 +12212,30 @@
         "leader_sashi": "mid_3_7",
         "line_count": "3",
         "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "037520261203",
+      "actual": [
+        1,
+        3,
+        4
+      ],
+      "top1_pair": [
+        1,
+        3
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "leader_then_second",
+      "features": {
+        "day": "20261203",
+        "finish": "leader_then_second",
+        "prediction": "same_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "mid_3_7",
+        "leader_sashi": "low_0_2",
+        "line_count": "3",
+        "top_pick": "first_correct"
       }
     },
     {
@@ -15668,6 +15884,30 @@
         "leader_sashi": "mid_3_7",
         "line_count": "3",
         "top_pick": "first_correct"
+      }
+    },
+    {
+      "race_id": "047520261203",
+      "actual": [
+        3,
+        2,
+        7
+      ],
+      "top1_pair": [
+        2,
+        3
+      ],
+      "top10_trifecta_hit": false,
+      "finish_type": "second_then_leader",
+      "features": {
+        "day": "20261203",
+        "finish": "second_then_leader",
+        "prediction": "same_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "mid_3_7",
+        "leader_sashi": "low_0_2",
+        "line_count": "3",
+        "top_pick": "first_wrong"
       }
     },
     {
@@ -33911,6 +34151,30 @@
       }
     },
     {
+      "race_id": "103820261203",
+      "actual": [
+        1,
+        4,
+        7
+      ],
+      "top1_pair": [
+        1,
+        4
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "leader_then_second",
+      "features": {
+        "day": "20261203",
+        "finish": "leader_then_second",
+        "prediction": "same_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "mid_3_7",
+        "leader_sashi": "low_0_2",
+        "line_count": "4",
+        "top_pick": "first_correct"
+      }
+    },
+    {
       "race_id": "104420261118",
       "actual": [
         1,
@@ -35975,6 +36239,30 @@
       }
     },
     {
+      "race_id": "113820261203",
+      "actual": [
+        4,
+        3,
+        7
+      ],
+      "top1_pair": [
+        1,
+        3
+      ],
+      "top10_trifecta_hit": false,
+      "finish_type": "leader_then_second",
+      "features": {
+        "day": "20261203",
+        "finish": "leader_then_second",
+        "prediction": "cross_line_pair",
+        "leader_b": "low_0_2",
+        "leader_maku": "high_8_plus",
+        "leader_sashi": "mid_3_7",
+        "line_count": "4",
+        "top_pick": "first_wrong"
+      }
+    },
+    {
       "race_id": "114620261110",
       "actual": [
         4,
@@ -36332,6 +36620,30 @@
         "leader_sashi": "low_0_2",
         "line_count": "3",
         "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "114820261203",
+      "actual": [
+        3,
+        5,
+        2
+      ],
+      "top1_pair": [
+        3,
+        5
+      ],
+      "top10_trifecta_hit": true,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "cross_line_pair",
+        "leader_b": "mid_3_7",
+        "leader_maku": "high_8_plus",
+        "leader_sashi": "mid_3_7",
+        "line_count": "3",
+        "top_pick": "first_correct"
       }
     },
     {
@@ -37915,6 +38227,30 @@
         "leader_maku": "low_0_2",
         "leader_sashi": "low_0_2",
         "line_count": "3",
+        "top_pick": "first_wrong"
+      }
+    },
+    {
+      "race_id": "124820261203",
+      "actual": [
+        4,
+        1,
+        6
+      ],
+      "top1_pair": [
+        2,
+        4
+      ],
+      "top10_trifecta_hit": false,
+      "finish_type": "cross_line",
+      "features": {
+        "day": "20261203",
+        "finish": "cross_line",
+        "prediction": "same_line_pair",
+        "leader_b": "high_8_plus",
+        "leader_maku": "mid_3_7",
+        "leader_sashi": "low_0_2",
+        "line_count": "4",
         "top_pick": "first_wrong"
       }
     },
