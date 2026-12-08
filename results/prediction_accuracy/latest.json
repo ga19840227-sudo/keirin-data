@@ -1,9 +1,9 @@
 {
   "forecasts": 1890,
-  "settled_forecasts": 1850,
-  "top1_pair_hits": 372,
-  "top3_pair_hits": 769,
-  "top10_pair_hits": 1307,
+  "settled_forecasts": 1853,
+  "top1_pair_hits": 373,
+  "top3_pair_hits": 770,
+  "top10_pair_hits": 1309,
   "missing_results": [
     "014720261208",
     "015120261126",
@@ -11,16 +11,13 @@
     "018420261110",
     "024720261208",
     "028120261208",
-    "032420261208",
     "034720261208",
     "038120261208",
     "042320261206",
-    "042420261208",
     "044720261208",
     "044820261124",
     "045120261121",
     "048120261208",
-    "052420261208",
     "054720261208",
     "055120261121",
     "058120261208",
@@ -5868,6 +5865,21 @@
       "top10_hit": true
     },
     {
+      "race_id": "032420261208",
+      "actual": [
+        1,
+        7,
+        2
+      ],
+      "top1_pair": [
+        5,
+        1
+      ],
+      "top1_hit": false,
+      "top3_hit": false,
+      "top10_hit": true
+    },
+    {
       "race_id": "032520261110",
       "actual": [
         5,
@@ -8673,6 +8685,21 @@
       "top10_hit": true
     },
     {
+      "race_id": "042420261208",
+      "actual": [
+        5,
+        4,
+        7
+      ],
+      "top1_pair": [
+        5,
+        4
+      ],
+      "top1_hit": true,
+      "top3_hit": true,
+      "top10_hit": true
+    },
+    {
       "race_id": "042520261110",
       "actual": [
         1,
@@ -11431,6 +11458,21 @@
       "top1_hit": false,
       "top3_hit": true,
       "top10_hit": true
+    },
+    {
+      "race_id": "052420261208",
+      "actual": [
+        5,
+        2,
+        3
+      ],
+      "top1_pair": [
+        6,
+        2
+      ],
+      "top1_hit": false,
+      "top3_hit": false,
+      "top10_hit": false
     },
     {
       "race_id": "052520261110",
@@ -27799,69 +27841,69 @@
     }
   ],
   "note": "Pre-start forecasts only; pair hit means exact first and second; odds/payout excluded.",
-  "top1_pair_hit_rate": 0.2011,
-  "top3_pair_hit_rate": 0.4157,
-  "top10_pair_hit_rate": 0.7065,
+  "top1_pair_hit_rate": 0.2013,
+  "top3_pair_hit_rate": 0.4155,
+  "top10_pair_hit_rate": 0.7064,
   "trifecta": {
-    "settled_races": 1850,
+    "settled_races": 1853,
     "ranked": {
       "1": {
-        "races": 1784,
-        "hits": 133,
-        "stake_yen": 178400,
-        "hit_rate": 0.0746
+        "races": 1787,
+        "hits": 134,
+        "stake_yen": 178700,
+        "hit_rate": 0.075
       },
       "3": {
-        "races": 1784,
-        "hits": 322,
-        "stake_yen": 535200,
-        "hit_rate": 0.1805
+        "races": 1787,
+        "hits": 323,
+        "stake_yen": 536100,
+        "hit_rate": 0.1807
       },
       "5": {
-        "races": 1784,
-        "hits": 440,
-        "stake_yen": 892000,
-        "hit_rate": 0.2466
+        "races": 1787,
+        "hits": 441,
+        "stake_yen": 893500,
+        "hit_rate": 0.2468
       },
       "10": {
-        "races": 1784,
-        "hits": 654,
-        "stake_yen": 1784000,
-        "hit_rate": 0.3666
+        "races": 1787,
+        "hits": 655,
+        "stake_yen": 1787000,
+        "hit_rate": 0.3665
       },
       "20": {
-        "races": 1784,
-        "hits": 891,
-        "stake_yen": 3568000,
-        "hit_rate": 0.4994
+        "races": 1787,
+        "hits": 892,
+        "stake_yen": 3574000,
+        "hit_rate": 0.4992
       }
     },
     "plans": {
       "1": {
-        "races": 1850,
-        "hits": 372,
-        "stake_yen": 938000,
+        "races": 1853,
+        "hits": 373,
+        "stake_yen": 939500,
         "verified_payout_yen": 0,
         "payout_verified_races": 0,
-        "hit_rate": 0.2011,
+        "hit_rate": 0.2013,
         "roi": null
       },
       "2": {
-        "races": 1850,
-        "hits": 622,
-        "stake_yen": 1876000,
+        "races": 1853,
+        "hits": 623,
+        "stake_yen": 1879000,
         "verified_payout_yen": 0,
         "payout_verified_races": 0,
         "hit_rate": 0.3362,
         "roi": null
       },
       "3": {
-        "races": 1850,
-        "hits": 769,
-        "stake_yen": 2814000,
+        "races": 1853,
+        "hits": 770,
+        "stake_yen": 2818500,
         "verified_payout_yen": 0,
         "payout_verified_races": 0,
-        "hit_rate": 0.4157,
+        "hit_rate": 0.4155,
         "roi": null
       }
     },
@@ -27869,58 +27911,58 @@
   },
   "development_scenarios": {
     "ability": {
-      "races": 1850,
+      "races": 1853,
       "top1_hits": 238,
       "top3_hits": 616,
-      "top10_hits": 1194,
-      "top1_hit_rate": 0.1286,
-      "top3_hit_rate": 0.333,
-      "top10_hit_rate": 0.6454
+      "top10_hits": 1197,
+      "top1_hit_rate": 0.1284,
+      "top3_hit_rate": 0.3324,
+      "top10_hit_rate": 0.646
     },
     "front_control": {
-      "races": 1850,
+      "races": 1853,
       "top1_hits": 192,
-      "top3_hits": 527,
-      "top10_hits": 1137,
-      "top1_hit_rate": 0.1038,
+      "top3_hits": 528,
+      "top10_hits": 1140,
+      "top1_hit_rate": 0.1036,
       "top3_hit_rate": 0.2849,
-      "top10_hit_rate": 0.6146
+      "top10_hit_rate": 0.6152
     },
     "makuri": {
-      "races": 1850,
+      "races": 1853,
       "top1_hits": 223,
       "top3_hits": 594,
-      "top10_hits": 1178,
-      "top1_hit_rate": 0.1205,
-      "top3_hit_rate": 0.3211,
-      "top10_hit_rate": 0.6368
+      "top10_hits": 1181,
+      "top1_hit_rate": 0.1203,
+      "top3_hit_rate": 0.3206,
+      "top10_hit_rate": 0.6373
     },
     "second_sashi": {
-      "races": 1850,
+      "races": 1853,
       "top1_hits": 198,
-      "top3_hits": 541,
-      "top10_hits": 1136,
-      "top1_hit_rate": 0.107,
-      "top3_hit_rate": 0.2924,
-      "top10_hit_rate": 0.6141
+      "top3_hits": 542,
+      "top10_hits": 1137,
+      "top1_hit_rate": 0.1069,
+      "top3_hit_rate": 0.2925,
+      "top10_hit_rate": 0.6136
     },
     "line_cohesion": {
-      "races": 1850,
-      "top1_hits": 322,
-      "top3_hits": 714,
-      "top10_hits": 1281,
-      "top1_hit_rate": 0.1741,
+      "races": 1853,
+      "top1_hits": 323,
+      "top3_hits": 715,
+      "top10_hits": 1284,
+      "top1_hit_rate": 0.1743,
       "top3_hit_rate": 0.3859,
-      "top10_hit_rate": 0.6924
+      "top10_hit_rate": 0.6929
     },
     "mixed": {
-      "races": 1850,
-      "top1_hits": 353,
-      "top3_hits": 721,
-      "top10_hits": 1282,
-      "top1_hit_rate": 0.1908,
-      "top3_hit_rate": 0.3897,
-      "top10_hit_rate": 0.693
+      "races": 1853,
+      "top1_hits": 354,
+      "top3_hits": 722,
+      "top10_hits": 1284,
+      "top1_hit_rate": 0.191,
+      "top3_hit_rate": 0.3896,
+      "top10_hit_rate": 0.6929
     }
   },
   "scenario_warning": "Six fixed hypotheses; no fitting or verified improvement. Small samples cannot establish superiority."
