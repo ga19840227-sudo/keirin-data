@@ -1,0 +1,312 @@
+{
+  "race_id": "058520261210",
+  "status": "HEURISTIC_NOT_VALIDATED",
+  "model_version": "scenario_order_v1",
+  "top_trifecta": [
+    {
+      "combination": [
+        9,
+        3,
+        5
+      ],
+      "uncalibrated_probability": 0.0095314
+    },
+    {
+      "combination": [
+        3,
+        9,
+        5
+      ],
+      "uncalibrated_probability": 0.0089521
+    },
+    {
+      "combination": [
+        9,
+        5,
+        3
+      ],
+      "uncalibrated_probability": 0.0083125
+    },
+    {
+      "combination": [
+        9,
+        5,
+        7
+      ],
+      "uncalibrated_probability": 0.0079864
+    },
+    {
+      "combination": [
+        5,
+        9,
+        3
+      ],
+      "uncalibrated_probability": 0.007852
+    },
+    {
+      "combination": [
+        9,
+        5,
+        2
+      ],
+      "uncalibrated_probability": 0.0075878
+    },
+    {
+      "combination": [
+        5,
+        9,
+        7
+      ],
+      "uncalibrated_probability": 0.007544
+    },
+    {
+      "combination": [
+        5,
+        3,
+        9
+      ],
+      "uncalibrated_probability": 0.0072735
+    },
+    {
+      "combination": [
+        9,
+        7,
+        5
+      ],
+      "uncalibrated_probability": 0.0071747
+    },
+    {
+      "combination": [
+        5,
+        9,
+        2
+      ],
+      "uncalibrated_probability": 0.0071674
+    },
+    {
+      "combination": [
+        5,
+        7,
+        9
+      ],
+      "uncalibrated_probability": 0.006938
+    },
+    {
+      "combination": [
+        5,
+        1,
+        9
+      ],
+      "uncalibrated_probability": 0.0068656
+    },
+    {
+      "combination": [
+        9,
+        2,
+        5
+      ],
+      "uncalibrated_probability": 0.0067586
+    },
+    {
+      "combination": [
+        3,
+        5,
+        9
+      ],
+      "uncalibrated_probability": 0.0067199
+    },
+    {
+      "combination": [
+        5,
+        2,
+        9
+      ],
+      "uncalibrated_probability": 0.0065344
+    },
+    {
+      "combination": [
+        7,
+        5,
+        9
+      ],
+      "uncalibrated_probability": 0.006374
+    },
+    {
+      "combination": [
+        7,
+        9,
+        5
+      ],
+      "uncalibrated_probability": 0.0062263
+    },
+    {
+      "combination": [
+        1,
+        5,
+        9
+      ],
+      "uncalibrated_probability": 0.0061248
+    },
+    {
+      "combination": [
+        9,
+        5,
+        1
+      ],
+      "uncalibrated_probability": 0.006042
+    },
+    {
+      "combination": [
+        9,
+        3,
+        7
+      ],
+      "uncalibrated_probability": 0.0059881
+    }
+  ],
+  "line_groups": [
+    [
+      1,
+      5
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      4,
+      6
+    ],
+    [
+      9,
+      3
+    ]
+  ],
+  "predicted_first_second": [
+    {
+      "pair": [
+        9,
+        5
+      ],
+      "uncalibrated_probability": 0.041772
+    },
+    {
+      "pair": [
+        5,
+        9
+      ],
+      "uncalibrated_probability": 0.039458
+    },
+    {
+      "pair": [
+        9,
+        3
+      ],
+      "uncalibrated_probability": 0.034619
+    },
+    {
+      "pair": [
+        3,
+        9
+      ],
+      "uncalibrated_probability": 0.032515
+    },
+    {
+      "pair": [
+        5,
+        3
+      ],
+      "uncalibrated_probability": 0.028191
+    },
+    {
+      "pair": [
+        5,
+        1
+      ],
+      "uncalibrated_probability": 0.02795
+    },
+    {
+      "pair": [
+        5,
+        7
+      ],
+      "uncalibrated_probability": 0.027085
+    },
+    {
+      "pair": [
+        9,
+        7
+      ],
+      "uncalibrated_probability": 0.026243
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "uncalibrated_probability": 0.026045
+    },
+    {
+      "pair": [
+        5,
+        2
+      ],
+      "uncalibrated_probability": 0.025733
+    }
+  ],
+  "plans": [
+    {
+      "first_second_pairs": [
+        [
+          9,
+          5
+        ]
+      ],
+      "third": "ALL_EXCEPT_FIRST_SECOND",
+      "ticket_count": 7,
+      "cost_yen": 700,
+      "hit_probability_uncalibrated": 0.041772,
+      "expected_return_ratio_uncalibrated": null
+    },
+    {
+      "first_second_pairs": [
+        [
+          9,
+          5
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "third": "ALL_EXCEPT_FIRST_SECOND",
+      "ticket_count": 14,
+      "cost_yen": 1400,
+      "hit_probability_uncalibrated": 0.08123,
+      "expected_return_ratio_uncalibrated": null
+    },
+    {
+      "first_second_pairs": [
+        [
+          9,
+          5
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "third": "ALL_EXCEPT_FIRST_SECOND",
+      "ticket_count": 21,
+      "cost_yen": 2100,
+      "hit_probability_uncalibrated": 0.115848,
+      "expected_return_ratio_uncalibrated": null
+    }
+  ],
+  "warning": "Illustrative integrated model; probabilities and EV must be calibrated and tested on genuine pre-race snapshots."
+}
